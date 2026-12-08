@@ -1,0 +1,20 @@
+{
+  "name": "native_sparse_attention_pytorch",
+  "package": "native-sparse-attention-pytorch",
+  "version": "1.0.0",
+  "title": "مكتبة native_sparse_attention_pytorch — مكتبة native_sparse_attention_pytorch للغة APL للغة APL",
+  "description": "مكتبة native_sparse_attention_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة native_sparse_attention_pytorch.",
+  "entry": "native_sparse_attention_pytorch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "native-sparse-attention-pytorch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "native_sparse_attention_pytorch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-native_sparse_attention_pytorch"
+}
