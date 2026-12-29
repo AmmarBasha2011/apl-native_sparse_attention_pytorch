@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة native_sparse_attention_pytorch للغة APL
 
 مكتبة native_sparse_attention_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `native_sparse_attention_pytorch`.
